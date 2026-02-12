@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.menu {
+  background-color: #eeec89;
+  height: 150px;
+} 
+
+.logo {
+  background-color: #7ad4c8;
+  height: 80px;
+  width: 280px;
+  margin: 30px;
+} 
+
+.botonGris {
+  background-color: #7ad4c8;
+  height: 50px;
+  width: 280px;
+  margin: 30px;
+} 
+
+.botonNaranja {
+  background-color: #da6e6e;
+  height: 50px;
+  width: 280px;
+  margin: 30px;
+
+} 
